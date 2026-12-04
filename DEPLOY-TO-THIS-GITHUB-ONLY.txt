@@ -1,12 +1,7 @@
-samarahealth.in v2.12.0 — SEO update — upload ONLY to GitHub repo: samarahealth-site (samarahealth.in)
+samarahealth.in v2.13.0 — Reviews — upload ONLY to GitHub repo: samarahealth-site (samarahealth.in)
 
-What changed (no visible change on the pages):
- - Home page title in Google: "Samara Health Care | Assisted Living in Mogappair, Chennai" (was brand-only).
- - Every page: X/Twitter share title, description and image added.
- - Every page: robots tag added (index, follow); 404 page set to noindex.
- - css/js links carry ?v=2.12.0 so browsers load fresh files.
-
-Upload these files keeping the same folders:
-   404.html, about.html, careers.html, contact.html, index.html, privacy.html, services.html,
-   js/i18n.js, source/build.py, source/content.py, VERSION.txt
-No Supabase / Edge Function change.
+What changed (04-12-2026, with ERP 2.22.96 / SQL 511):
+ - Home page: "What families say" — Google rating, Write a review / See all on Google buttons and the 3 latest reviews
+   approved in the ERP; "Read all reviews" opens samaraassistedliving.com/reviews.html.
+ - New file js/samara-reviews.js; source/build.py and source/content.py updated (rebuild keeps the section).
+ - css/js links carry ?v=2.13.0.

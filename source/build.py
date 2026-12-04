@@ -4,7 +4,7 @@ import json, os, html
 from content import T
 
 OUT = __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..')
-VERSION = '2.12.0'
+VERSION = '2.13.0'
 SITE = 'https://samarahealth.in'
 PHONE1, PHONE1_T = '+91 99767 35577', '+919976735577'
 PHONE2, PHONE2_T = '+91 73959 61616', '+917395961616'
@@ -193,6 +193,7 @@ def page(fname, title_key, desc, body, active=None, og_image='assets/photos/cent
 <script src="js/site.js?v={VERSION}"></script>
 <script src="js/samara-ai.js?v={VERSION}"></script>
 <script src="js/samara-speech.js?v={VERSION}"></script>
+<script src="js/samara-reviews.js?v={VERSION}" defer></script>
 </body>
 </html>
 '''
@@ -403,6 +404,13 @@ home = f'''<section class="hero">
       <li>{icon("receipt")}{t("home.digital.l4")}</li>
       <li>{icon("doc")}{t("home.digital.l6")}</li>
     </ul>
+  </div>
+</section>
+
+<section class="section" id="reviews">
+  <div class="wrap">
+    <div class="sec-head reveal">{t("home.rev.k","p","kicker")}{t("home.rev.h","h2")}{t("home.rev.p","p")}</div>
+    <div data-samara-reviews="compact" data-limit="3"></div>
   </div>
 </section>
 
