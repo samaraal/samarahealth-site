@@ -4,7 +4,7 @@ import json, os, html
 from content import T
 
 OUT = __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..')
-VERSION = '2.13.0'
+VERSION = '2.14.0'
 SITE = 'https://samarahealth.in'
 PHONE1, PHONE1_T = '+91 99767 35577', '+919976735577'
 PHONE2, PHONE2_T = '+91 73959 61616', '+917395961616'
@@ -67,7 +67,7 @@ def ornament():
     return f'<div class="ornament" aria-hidden="true">{feather()}</div>'
 
 NAV = [('index.html', 'nav.home'), ('about.html', 'nav.about'), ('services.html', 'nav.services'),
-       ('careers.html', 'nav.careers'), ('contact.html', 'nav.contact')]
+       ('reviews.html', 'nav.reviews'), ('careers.html', 'nav.careers'), ('contact.html', 'nav.contact')]
 
 def header(active):
     cur = ' aria-current="page"'
@@ -677,6 +677,13 @@ privacy = page_head('pv.k', 'pv.h1', None, 'footer.privacy') + f'''
 </section>'''
 page('privacy.html', 'pv.title', 'Privacy notice for enquiries made on the Samara Health Care website.', privacy)
 
+# ---------------- REVIEWS (v2.14.0) ----------------
+reviews = page_head('rev.k', 'rev.h1', 'rev.lead', 'nav.reviews') + '''
+<section class="section">
+  <div class="wrap"><div data-samara-reviews="page"></div></div>
+</section>'''
+page('reviews.html', 'rev.title', 'What families say about Samara Assisted Living, Mogappair West, Chennai — Google reviews of our post-hospital, step-down and elder care.', reviews)
+
 # ---------------- 404 ----------------
 nf = f'''<section class="page-head nf">
   <div class="wrap narrow">{feather()}{t("nf.h1","h1")}{t("nf.p","p","lead")}<p><a class="btn btn-primary" href="/">{t("nf.cta")}</a></p></div>
@@ -688,7 +695,7 @@ os.makedirs(os.path.join(OUT, 'js'), exist_ok=True)
 dic = {'en': {k: v[0] for k, v in T.items()}, 'ta': {k: v[1] for k, v in T.items()}}
 with open(os.path.join(OUT, 'js/i18n.js'), 'w', encoding='utf-8') as f:
     f.write('/* Generated from content.py — English and Tamil text for every page. */\nwindow.SAMARA_I18N=' + json.dumps(dic, ensure_ascii=False, indent=0) + ';\n')
-urls = ['', 'about.html', 'services.html', 'careers.html', 'contact.html', 'privacy.html']
+urls = ['', 'about.html', 'services.html', 'reviews.html', 'careers.html', 'contact.html', 'privacy.html']
 with open(os.path.join(OUT, 'sitemap.xml'), 'w') as f:
     f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
             ''.join(f'  <url><loc>{SITE}/{u}</loc></url>\n' for u in urls) + '</urlset>\n')
