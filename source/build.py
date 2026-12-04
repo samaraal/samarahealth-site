@@ -4,7 +4,7 @@ import json, os, html
 from content import T
 
 OUT = __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..')
-VERSION = '2.14.0'
+VERSION = '2.14.1'
 SITE = 'https://samarahealth.in'
 PHONE1, PHONE1_T = '+91 99767 35577', '+919976735577'
 PHONE2, PHONE2_T = '+91 73959 61616', '+917395961616'
@@ -679,6 +679,7 @@ page('privacy.html', 'pv.title', 'Privacy notice for enquiries made on the Samar
 
 # ---------------- REVIEWS (v2.14.0) ----------------
 reviews = page_head('rev.k', 'rev.h1', 'rev.lead', 'nav.reviews') + '''
+<style>.page-head h1{color:#c2185b;font-weight:800}.page-head .lead{font-size:1.4rem;line-height:1.5;color:#4a3a42;font-weight:500}</style>
 <section class="section">
   <div class="wrap"><div data-samara-reviews="page"></div></div>
 </section>'''

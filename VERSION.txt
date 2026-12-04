@@ -1,5 +1,6 @@
 samarahealth.in — version history
 ---------------------------------
+v2.14.1 (04 Dec 2026) Reviews page: heading in bold pink, the line under it in larger text.
 v2.14.0 (04 Dec 2026) "Reviews" added to the top menu; new Reviews page (reviews.html) "What Families Say About Samara" with all approved reviews; home section heading "Trusted by families for compassionate, professional care"; "Read all reviews" now opens this site's own Reviews page.
 v2.13.0 (04 Dec 2026) Home page: "What families say" — Samara's Google rating (★ 5.0 · 49 Google reviews), Write a review / See all on Google buttons and the 3 latest reviews approved in the ERP (Feedback & Reviews → Show on website); "Read all reviews" opens samaraassistedliving.com/reviews.html. Updates by itself — no website change needed when a review is approved.
 v2.12.0 (20 Oct 2026) SEO: home page title now 'Samara Health Care | Assisted Living in Mogappair, Chennai' (was brand-only); Twitter/X share title, description and image added on every page; robots meta tag added (404 page set to noindex). No visible change to the pages.
