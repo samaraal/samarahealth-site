@@ -4,7 +4,7 @@ import json, os, html
 from content import T
 
 OUT = __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..')
-VERSION = '2.14.7'
+VERSION = '2.14.8'
 SITE = 'https://samarahealth.in'
 PHONE1, PHONE1_T = '+91 99767 35577', '+919976735577'
 PHONE2, PHONE2_T = '+91 73391 21616', '+917339121616'
@@ -91,7 +91,7 @@ def header(active):
 <header class="site-header" id="site-header">
   <div class="wrap nav-row">
     <a class="brand" href="index.html" aria-label="Samara Health Care — home">
-      <img src="assets/samara-mark.png" alt="Samara" width="720" height="258">
+      <img src="assets/samara-mark.png?v={VERSION}" alt="Samara" width="720" height="258">
       <span class="brand-sub" data-i18n="brand.sub">{T["brand.sub"][0]}</span>
     </a>
     <nav class="main-nav" id="main-nav" aria-label="Main">
@@ -109,7 +109,7 @@ def footer():
     return f'''<footer class="site-footer">
   <div class="wrap foot-grid">
     <div class="foot-brand">
-      <a class="foot-logo" href="index.html" aria-label="Samara Health Care — home"><img src="assets/samara-mark.png" alt="Samara" width="720" height="258" loading="lazy"></a>
+      <a class="foot-logo" href="index.html" aria-label="Samara Health Care — home"><img src="assets/samara-mark.png?v={VERSION}" alt="Samara" width="720" height="258" loading="lazy"></a>
       {t("footer.about","p")}
       {t("tagline","p","foot-tag")}
     </div>
