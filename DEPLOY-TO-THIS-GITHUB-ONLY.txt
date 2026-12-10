@@ -1,6 +1,9 @@
-samarahealth.in v2.14.1 — Reviews heading pink + larger line — upload ONLY to GitHub repo: samarahealth-site (samarahealth.in)
+samarahealth.in v2.14.2 — Google Analytics — upload ONLY to GitHub repo: samarahealth-site (samarahealth.in)
 
-What changed (04-12-2026):
- - "Reviews" added to the top menu of every page; new page reviews.html ("What Families Say About Samara", all approved reviews).
- - Home section heading: "Trusted by families for compassionate, professional care".
- - "Read all reviews" opens this site's own Reviews page. source/build.py + source/content.py updated; ?v=2.14.0.
+What changed (10-12-2026):
+ - Google Analytics tag (G-DZKWFYWBVN) added right after <head> on every page.
+ - source/build.py updated so future builds keep the tag; ?v=2.14.2.
+ - No visible change to the pages.
+
+Upload these files at the same paths: 404.html about.html careers.html contact.html index.html
+privacy.html reviews.html services.html VERSION.txt source/build.py
