@@ -45,6 +45,12 @@
       sub.style.fontSize = (fs * target / natural) + 'px';
       return;
     }
+    // grow the letters with the logo (letters fill about 62% of the width, spacing the rest)
+    var fs0 = parseFloat(getComputedStyle(sub).fontSize);
+    if(natural < target * 0.62){
+      sub.style.fontSize = (fs0 * target * 0.62 / natural) + 'px';
+      natural = sub.getBoundingClientRect().width;
+    }
     sub.style.letterSpacing = '10px';
     var k = (sub.getBoundingClientRect().width - natural) / 10;   // how many gaps the browser actually spaces
     if(k > 1){
