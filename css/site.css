@@ -509,3 +509,8 @@ html[lang="ta"] .main-nav a::after{left:10px;right:10px}}
 .foot-addr li > span > span{display:block}
 .site-footer a.foot-dir{display:inline-block;margin-top:8px;color:#f7a6c9;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .foot-addr + ul{margin-top:14px}
+/* v2.14.9 — footer logo: Samara assisted living + "Centre for Nursing Excellence" */
+.site-footer .foot-logo{display:inline-flex;flex-direction:column;align-items:center;padding:18px 22px 14px;text-decoration:none}
+.site-footer .foot-logo img{width:230px}
+.site-footer .foot-logo-tag{display:block;margin-top:8px;font:700 1rem/1.2 var(--font-body);color:#c81c66;letter-spacing:.01em;white-space:nowrap}
+html[lang="ta"] .site-footer .foot-logo-tag{font-size:1.02rem}

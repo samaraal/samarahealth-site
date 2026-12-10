@@ -22,8 +22,8 @@ T = {
 "cta.whatsapp": ("WhatsApp", "வாட்ஸ்அப்"),
 "cta.enquire": ("Make an enquiry", "விசாரணை அனுப்ப"),
 "cta.visit_sal": ("Visit Samara Assisted Living", "சமரா அசிஸ்டட் லிவிங் இணையதளம்"),
-"footer.about": ("Centre for Nursing Excellence — hospital-standard care for all ages, in a homely atmosphere.",
-                 "நர்சிங் சிறப்பு மையம் — அனைத்து வயதினருக்கும், வீட்டுச் சூழலில் மருத்துவமனைத் தரப் பராமரிப்பு."),
+"footer.about": ("Hospital-standard care for all ages, in a homely atmosphere.",
+                 "அனைத்து வயதினருக்கும், வீட்டுச் சூழலில் மருத்துவமனைத் தரப் பராமரிப்பு."),
 "footer.explore": ("Explore", "பக்கங்கள்"),
 "footer.centre": ("Our centre", "எங்கள் மையம்"),
 "footer.reach": ("Reach us", "தொடர்புக்கு"),
@@ -197,6 +197,7 @@ T = {
 "con.wa": ("WhatsApp", "வாட்ஸ்அப்"),
 "con.addr": ("Address", "முகவரி"),
 "con.map": ("Open in Google Maps", "கூகுள் மேப்ஸில் பார்க்க"),
+"foot.logo.tag": ("Centre for Nursing Excellence", "நர்சிங் சிறப்பு மையம்"),
 "foot.dir": ("📍 Get directions", "📍 வழி பார்க்க"),
 "con.hours": ("Nursing care is available 24×7. For visits, please call ahead so we can welcome you.", "செவிலியர் பராமரிப்பு 24×7 கிடைக்கும். வருகைக்கு முன் அழைத்துத் தெரிவித்தால் உங்களை வரவேற்கத் தயாராக இருப்போம்."),
 

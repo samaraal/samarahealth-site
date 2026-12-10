@@ -1,5 +1,6 @@
 samarahealth.in — version history
 ---------------------------------
+v2.14.9 (10 Dec 2026) Footer logo: pink 'Samara assisted living' logo with 'Centre for Nursing Excellence' (Tamil: நர்சிங் சிறப்பு மையம்) under it, like the door-plate design; footer line now 'Hospital-standard care for all ages, in a homely atmosphere.'
 v2.14.8 (10 Dec 2026) Logo colour: the deep magenta (looked brownish) changed to Samara's pink shade (#C81C66, same as the ERP's pink wordmark) in assets/samara-mark.png — header and footer; feather gradient unchanged.
 v2.14.7 (10 Dec 2026) Header logo bigger so it stands out — 320 px on computers (250 px on small laptops / tablets, 200 px on phones); 'HEALTH CARE LLP' letters grow with it and still span exactly the logo width.
 v2.14.6 (10 Dec 2026) Header logo larger again — 240 px (160 px on phones), the 'Samara' letters now about the size of the 'Care that feels like family.' heading; 'HEALTH CARE LLP' still fitted to the logo width.

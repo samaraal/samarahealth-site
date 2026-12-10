@@ -4,7 +4,7 @@ import json, os, html
 from content import T
 
 OUT = __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..')
-VERSION = '2.14.8'
+VERSION = '2.14.9'
 SITE = 'https://samarahealth.in'
 PHONE1, PHONE1_T = '+91 99767 35577', '+919976735577'
 PHONE2, PHONE2_T = '+91 73391 21616', '+917339121616'
@@ -109,7 +109,7 @@ def footer():
     return f'''<footer class="site-footer">
   <div class="wrap foot-grid">
     <div class="foot-brand">
-      <a class="foot-logo" href="index.html" aria-label="Samara Health Care — home"><img src="assets/samara-mark.png?v={VERSION}" alt="Samara" width="720" height="258" loading="lazy"></a>
+      <a class="foot-logo" href="index.html" aria-label="Samara Health Care — home"><img src="assets/samara-logo-assisted.png?v={VERSION}" alt="Samara Assisted Living" width="1056" height="504" loading="lazy">{t("foot.logo.tag","span","foot-logo-tag")}</a>
       {t("footer.about","p")}
       {t("tagline","p","foot-tag")}
     </div>
