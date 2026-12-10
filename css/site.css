@@ -81,7 +81,7 @@ p{margin:0 0 1em}
 .site-header.scrolled{border-color:var(--line);box-shadow:0 6px 24px -12px rgba(70,12,45,.18)}
 .nav-row{display:flex;align-items:center;gap:22px;min-height:80px}
 .brand{display:flex;flex-direction:column;align-items:flex-start;text-decoration:none;line-height:1;flex-shrink:0}
-.brand img{width:175px;height:auto}
+.brand img{width:240px;height:auto}
 .brand-sub{font:700 .64rem/1 var(--font-body);letter-spacing:.28em;text-transform:uppercase;color:var(--charcoal);margin-top:5px;padding-left:5px}
 html[lang="ta"] .brand-sub{letter-spacing:.03em;font-size:.7rem}
 .main-nav{margin-left:auto}
@@ -474,7 +474,7 @@ html[lang="ta"] .site-footer h2{letter-spacing:.02em;font-size:.88rem}
   .field-row{grid-template-columns:1fr}
   .btn{white-space:normal;text-align:center;line-height:1.25;padding:12px 22px}
   .hero-actions .btn,.row-actions .btn,.band-actions .btn{width:100%}
-  .brand img{width:140px}
+  .brand img{width:160px}
   .card{padding:26px 22px}
   .hero-media{padding:0 0 20px 12px}
   .fc-a{bottom:-22px;left:0}
