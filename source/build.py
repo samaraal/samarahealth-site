@@ -4,7 +4,7 @@ import json, os, html
 from content import T
 
 OUT = __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..')
-VERSION = '2.14.9'
+VERSION = '2.14.10'
 SITE = 'https://samarahealth.in'
 PHONE1, PHONE1_T = '+91 99767 35577', '+919976735577'
 PHONE2, PHONE2_T = '+91 73391 21616', '+917339121616'
@@ -57,8 +57,8 @@ FEATHER = '<img src="assets/samara-feather.png" alt="" width="85" height="120" a
 def pic(name, alt, cls='', eager=False, w=1280, h=720):
     load = 'fetchpriority="high"' if eager else 'loading="lazy"'
     c = f' class="{cls}"' if cls else ''
-    return (f'<picture{c}><source srcset="assets/photos/{name}.webp" type="image/webp">'
-            f'<img src="assets/photos/{name}.jpg" alt="{html.escape(alt)}" width="{w}" height="{h}" {load} decoding="async"></picture>')
+    return (f'<picture{c}><source srcset="assets/photos/{name}.webp?v={VERSION}" type="image/webp">'
+            f'<img src="assets/photos/{name}.jpg?v={VERSION}" alt="{html.escape(alt)}" width="{w}" height="{h}" {load} decoding="async"></picture>')
 
 def feather(cls=''):
     c = f' class="{cls}"' if cls else ''
