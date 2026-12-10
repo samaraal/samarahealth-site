@@ -1,5 +1,6 @@
 samarahealth.in — version history
 ---------------------------------
+v2.14.3 (10 Dec 2026) Positioning: Samara as a "Centre for Nursing Excellence" for all age groups (not only elders) — home title, kicker and lead, About lead and vision, footer, home meta description and Samara AI answer updated (English + Tamil). Elder care kept as one of the services.
 v2.14.2 (10 Dec 2026) Google Analytics added to every page (Google tag G-DZKWFYWBVN, Samara Health Care property, stream 'Samara Health Care LLP Website'). No visible change to the pages.
 v2.14.1 (04 Dec 2026) Reviews page: heading in bold pink, the line under it in larger text.
 v2.14.0 (04 Dec 2026) "Reviews" added to the top menu; new Reviews page (reviews.html) "What Families Say About Samara" with all approved reviews; home section heading "Trusted by families for compassionate, professional care"; "Read all reviews" now opens this site's own Reviews page.

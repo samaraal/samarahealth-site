@@ -4,7 +4,7 @@ import json, os, html
 from content import T
 
 OUT = __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..')
-VERSION = '2.14.2'
+VERSION = '2.14.3'
 SITE = 'https://samarahealth.in'
 PHONE1, PHONE1_T = '+91 99767 35577', '+919976735577'
 PHONE2, PHONE2_T = '+91 73959 61616', '+917395961616'
@@ -440,7 +440,7 @@ home = f'''<section class="hero">
   </div>
 </section>
 {cta_band()}'''
-page('index.html', 'home.title', 'Samara Health Care LLP — compassionate elder care and post-hospital recovery. Our first centre, Samara Assisted Living, is open in Mogappair West, Chennai.', home)
+page('index.html', 'home.title', 'Samara Health Care LLP — a Centre for Nursing Excellence: post-hospital, post-surgery and step-down care for all ages, with 24x7 nursing. Our first centre, Samara Assisted Living, is open in Mogappair West, Chennai.', home)
 
 # ---------------- ABOUT ----------------
 about = page_head('about.k', 'about.h1', 'about.lead', 'nav.about') + f'''
