@@ -25,7 +25,37 @@
     });
     var tk = document.body.getAttribute('data-title');
     if(tk && tr(tk)) document.title = tr(tk);
+    fitBrand();
   }
+
+  // v2.14.5: "HEALTH CARE LLP" under the header logo stretched to exactly the logo's width
+  // (the logo picture has a little empty space: visible part = 23..680 of 720 px)
+  function fitBrand(){
+    var img = document.querySelector('.site-header .brand img');
+    var sub = document.querySelector('.site-header .brand-sub');
+    if(!img || !sub || !img.offsetWidth) return;
+    var w = img.offsetWidth, left = w * 23 / 720, target = w * 657 / 720;
+    sub.style.letterSpacing = '0px'; sub.style.marginLeft = left + 'px'; sub.style.marginRight = '0px';
+    sub.style.whiteSpace = 'nowrap'; sub.style.display = 'inline-block'; sub.style.paddingLeft = '0';
+    sub.style.fontSize = '';
+    var natural = sub.getBoundingClientRect().width;
+    if(document.documentElement.lang === 'ta'){
+      // Tamil letters must not be spaced apart — grow the text size instead
+      var fs = parseFloat(getComputedStyle(sub).fontSize);
+      sub.style.fontSize = (fs * target / natural) + 'px';
+      return;
+    }
+    sub.style.letterSpacing = '10px';
+    var k = (sub.getBoundingClientRect().width - natural) / 10;   // how many gaps the browser actually spaces
+    if(k > 1){
+      var ls = (target - natural) / (k - 1);
+      sub.style.letterSpacing = ls + 'px';
+      sub.style.marginRight = (-ls) + 'px';   // no extra space after the last letter
+    }
+  }
+  window.addEventListener('load', fitBrand);
+  window.addEventListener('resize', fitBrand);
+  if(document.fonts && document.fonts.ready) document.fonts.ready.then(fitBrand);
 
   // language: ?lang=ta in the link wins, then the saved choice, else English
   var fromUrl = null;

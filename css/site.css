@@ -81,7 +81,7 @@ p{margin:0 0 1em}
 .site-header.scrolled{border-color:var(--line);box-shadow:0 6px 24px -12px rgba(70,12,45,.18)}
 .nav-row{display:flex;align-items:center;gap:22px;min-height:80px}
 .brand{display:flex;flex-direction:column;align-items:flex-start;text-decoration:none;line-height:1;flex-shrink:0}
-.brand img{width:128px;height:auto}
+.brand img{width:175px;height:auto}
 .brand-sub{font:700 .64rem/1 var(--font-body);letter-spacing:.28em;text-transform:uppercase;color:var(--charcoal);margin-top:5px;padding-left:5px}
 html[lang="ta"] .brand-sub{letter-spacing:.03em;font-size:.7rem}
 .main-nav{margin-left:auto}
@@ -474,7 +474,7 @@ html[lang="ta"] .site-footer h2{letter-spacing:.02em;font-size:.88rem}
   .field-row{grid-template-columns:1fr}
   .btn{white-space:normal;text-align:center;line-height:1.25;padding:12px 22px}
   .hero-actions .btn,.row-actions .btn,.band-actions .btn{width:100%}
-  .brand img{width:110px}
+  .brand img{width:140px}
   .card{padding:26px 22px}
   .hero-media{padding:0 0 20px 12px}
   .fc-a{bottom:-22px;left:0}
@@ -490,3 +490,21 @@ html[lang="ta"] .site-footer h2{letter-spacing:.02em;font-size:.88rem}
   .js .reveal{opacity:1;transform:none}
 }
 @media print{.topbar,.site-header,.float-cta,.band,.site-footer{display:none}body{background:#fff}}
+
+/* v2.14.4 — footer Call / WhatsApp buttons; Tamil menu on one line */
+.foot-btns{display:flex;flex-direction:column;gap:10px;margin:4px 0 14px}
+.site-footer a.foot-btn{display:flex;align-items:center;gap:12px;padding:10px 14px;border-radius:14px;background:#fff;color:#4d1733;box-shadow:0 6px 18px rgba(0,0,0,.18);max-width:290px;transition:transform .15s}
+.site-footer a.foot-btn:hover{color:#4d1733;transform:translateY(-1px)}
+.foot-btn small{display:block;font:800 .7rem/1.2 var(--font-body);letter-spacing:.08em;text-transform:uppercase;color:#9c0040}
+html[lang="ta"] .foot-btn small{letter-spacing:0;text-transform:none;font-size:.78rem}
+.foot-btn b{display:block;font-size:1.02rem;white-space:nowrap}
+.fb-ico{flex:0 0 36px;height:36px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#9c0040,#e03a7c)}
+.fb-wa .fb-ico{background:#25d366}
+.fb-ico .ic{width:18px;height:18px;color:#fff;margin:0}
+@media(min-width:901px){html[lang="ta"] .main-nav a{white-space:nowrap;font-size:.9rem;padding:10px 10px}
+html[lang="ta"] .main-nav a::after{left:10px;right:10px}}
+@media(min-width:901px) and (max-width:1280px){html[lang="ta"] .main-nav a{font-size:.84rem;padding:10px 7px}html[lang="ta"] .main-nav a::after{left:7px;right:7px}}
+.foot-addr li{line-height:1.7}
+.foot-addr li > span > span{display:block}
+.site-footer a.foot-dir{display:inline-block;margin-top:8px;color:#f7a6c9;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.foot-addr + ul{margin-top:14px}

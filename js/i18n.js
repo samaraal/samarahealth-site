@@ -21,7 +21,7 @@ window.SAMARA_I18N={
 "cta.whatsapp": "WhatsApp",
 "cta.enquire": "Make an enquiry",
 "cta.visit_sal": "Visit Samara Assisted Living",
-"footer.about": "Samara Health Care LLP builds and runs Centres for Nursing Excellence — compassionate, hospital-standard care for people of all ages after a hospital stay or surgery, step-down care and daily support.",
+"footer.about": "Centre for Nursing Excellence — hospital-standard care for all ages, in a homely atmosphere.",
 "footer.explore": "Explore",
 "footer.centre": "Our first centre",
 "footer.reach": "Reach us",
@@ -168,6 +168,7 @@ window.SAMARA_I18N={
 "con.wa": "WhatsApp",
 "con.addr": "Address",
 "con.map": "Open in Google Maps",
+"foot.dir": "📍 Get directions",
 "con.hours": "Nursing care is available 24×7. For visits, please call ahead so we can welcome you.",
 "pv.title": "Privacy Notice — Samara Health Care",
 "pv.k": "Privacy notice",
@@ -277,7 +278,7 @@ window.SAMARA_I18N={
 "faq.a6": "Through the secure Family Portal — daily care updates, medicines, vitals, physiotherapy progress and bills. And our team is always a phone call away.",
 "faq.more": "Have another question? Call or WhatsApp us — we are happy to help.",
 "car.roles.h": "Roles we hire for",
-"addr.full": "Samara Assisted Living\nRBK VILLA\nNo. 23-A, Reddipalayam Road\nJeswant Nagar Phase 1, Jaswant Nagar\nMogappair West, Chennai\nTamil Nadu 600037",
+"addr.full": "Samara Assisted Living\nRBK VILLA, No. 23-A\nReddipalayam Road\nJeswant Nagar Phase 1\nMogappair West\nChennai – 600 037\nTamil Nadu",
 "addr.first": "Our first centre · Mogappair West, Chennai – 37"
 },
 "ta": {
@@ -301,7 +302,7 @@ window.SAMARA_I18N={
 "cta.whatsapp": "வாட்ஸ்அப்",
 "cta.enquire": "விசாரணை அனுப்ப",
 "cta.visit_sal": "சமரா அசிஸ்டட் லிவிங் இணையதளம்",
-"footer.about": "மருத்துவமனை சிகிச்சை அல்லது சர்ஜரிக்குப் பின் குணமடைபவர்கள், Step-Down பராமரிப்பு, அன்றாட உதவி — அனைத்து வயதினருக்கும் மருத்துவமனைத் தரத்தில் கருணையான பராமரிப்பு வழங்கும் நர்சிங் சிறப்பு மையங்களை (Centre for Nursing Excellence) சமரா ஹெல்த் கேர் எல்எல்பி உருவாக்கி நடத்துகிறது.",
+"footer.about": "நர்சிங் சிறப்பு மையம் — அனைத்து வயதினருக்கும், வீட்டுச் சூழலில் மருத்துவமனைத் தரப் பராமரிப்பு.",
 "footer.explore": "பக்கங்கள்",
 "footer.centre": "எங்கள் முதல் மையம்",
 "footer.reach": "தொடர்புக்கு",
@@ -448,6 +449,7 @@ window.SAMARA_I18N={
 "con.wa": "வாட்ஸ்அப்",
 "con.addr": "முகவரி",
 "con.map": "கூகுள் மேப்ஸில் பார்க்க",
+"foot.dir": "📍 வழி பார்க்க",
 "con.hours": "செவிலியர் பராமரிப்பு 24×7 கிடைக்கும். வருகைக்கு முன் அழைத்துத் தெரிவித்தால் உங்களை வரவேற்கத் தயாராக இருப்போம்.",
 "pv.title": "தனியுரிமை அறிவிப்பு — சமரா ஹெல்த் கேர்",
 "pv.k": "தனியுரிமை அறிவிப்பு",
@@ -557,7 +559,7 @@ window.SAMARA_I18N={
 "faq.a6": "பாதுகாப்பான குடும்பத்தினர் போர்டல் மூலம் — தினசரி பராமரிப்புத் தகவல்கள், மருந்துகள், உடல்நிலை அளவீடுகள், பிசியோதெரபி முன்னேற்றம், கட்டணங்கள். எங்கள் குழுவும் ஒரு அழைப்பில் எப்போதும் கிடைக்கும்.",
 "faq.more": "வேறு கேள்வி உள்ளதா? அழைக்கவும் அல்லது வாட்ஸ்அப் செய்யவும் — உதவ மகிழ்ச்சியடைகிறோம்.",
 "car.roles.h": "நாங்கள் பணியமர்த்தும் பதவிகள்",
-"addr.full": "சமரா அசிஸ்டட் லிவிங்\nRBK VILLA\nNo. 23-A, Reddipalayam Road\nJeswant Nagar Phase 1, Jaswant Nagar\nமுகப்பேர் மேற்கு, சென்னை\nதமிழ்நாடு 600037",
+"addr.full": "சமரா அசிஸ்டட் லிவிங்\nRBK VILLA, No. 23-A\nReddipalayam Road\nJeswant Nagar Phase 1\nமுகப்பேர் மேற்கு\nசென்னை – 600 037\nதமிழ்நாடு",
 "addr.first": "எங்கள் முதல் மையம் · முகப்பேர் மேற்கு, சென்னை – 37"
 }
 };

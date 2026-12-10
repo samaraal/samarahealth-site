@@ -4,10 +4,11 @@ import json, os, html
 from content import T
 
 OUT = __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..')
-VERSION = '2.14.3'
+VERSION = '2.14.5'
 SITE = 'https://samarahealth.in'
 PHONE1, PHONE1_T = '+91 99767 35577', '+919976735577'
-PHONE2, PHONE2_T = '+91 73959 61616', '+917395961616'
+PHONE2, PHONE2_T = '+91 73391 21616', '+917339121616'
+WA_DISP = '+91 73959 61616'
 WA = '917395961616'
 SAL = 'https://samaraassistedliving.com/'
 LINKS = {
@@ -83,7 +84,7 @@ def header(active):
     </div>
     <div class="tb-right">
       <span class="tb-item hide-sm">{icon("clock")}{t("top.care")}</span>
-      <a class="tb-item" href="https://wa.me/{WA}" rel="noopener">{icon("chat")}WhatsApp</a>
+      <a class="tb-item" href="https://wa.me/{WA}" rel="noopener">{icon("chat")}WhatsApp {WA_DISP}</a>
     </div>
   </div>
 </div>
@@ -118,6 +119,9 @@ def footer():
     </div>
     <div>
       {t("footer.centre","h2")}
+      <ul class="foot-contact foot-addr">
+        <li>{icon("pin")}<span>{t("addr.full", extra=' style="white-space:pre-line"')}<a class="foot-dir" href="{LINKS['maps']}" rel="noopener">{t("foot.dir")}</a></span></li>
+      </ul>
       <ul>
         <li><a href="{SAL}" rel="noopener">Samara Assisted Living ↗</a></li>
         <li><a href="{LINKS['family']}" rel="noopener">{t("footer.family")} ↗</a></li>
@@ -126,12 +130,12 @@ def footer():
     </div>
     <div>
       {t("footer.reach","h2")}
-      <ul class="foot-contact">
-        <li><a href="tel:{PHONE1_T}">{icon("phone")}{PHONE1}</a></li>
-        <li><a href="tel:{PHONE2_T}">{icon("phone")}{PHONE2}</a></li>
-        <li><a href="https://wa.me/{WA}" rel="noopener">{icon("chat")}WhatsApp</a></li>
-        <li>{icon("pin")}{t("addr.full", extra=' style="white-space:pre-line"')}</li>
-      </ul>
+      <div class="foot-btns">
+        <a class="foot-btn" href="tel:{PHONE1_T}"><span class="fb-ico">{icon("phone")}</span><span><small data-i18n="cta.call">{T["cta.call"][0]}</small><b>{PHONE1}</b></span></a>
+        <a class="foot-btn" href="tel:{PHONE2_T}"><span class="fb-ico">{icon("phone")}</span><span><small data-i18n="cta.call">{T["cta.call"][0]}</small><b>{PHONE2}</b></span></a>
+        <a class="foot-btn fb-wa" href="https://wa.me/{WA}" rel="noopener"><span class="fb-ico">{icon("chat")}</span><span><small>WhatsApp</small><b>{WA_DISP}</b></span></a>
+      </div>
+
     </div>
   </div>
   <div class="wrap foot-base">
@@ -143,7 +147,7 @@ def footer():
   </div>
 </footer>
 <div class="float-cta" aria-label="Quick contact">
-  <a class="fc fc-call" href="tel:{PHONE2_T}" data-i18n-aria="cta.call" aria-label="Call us">{icon("phone")}</a>
+  <a class="fc fc-call" href="tel:{PHONE1_T}" data-i18n-aria="cta.call" aria-label="Call us">{icon("phone")}</a>
   <a class="fc fc-wa" href="https://wa.me/{WA}" rel="noopener" data-i18n-aria="cta.whatsapp" aria-label="WhatsApp">{icon("chat")}</a>
 </div>'''
 
@@ -211,8 +215,8 @@ def page(fname, title_key, desc, body, active=None, og_image='assets/photos/cent
 LDJSON = '<script type="application/ld+json">' + json.dumps({
     "@context": "https://schema.org", "@type": "MedicalOrganization",
     "name": "Samara Health Care LLP", "url": SITE + "/", "logo": SITE + "/assets/samara-assisted-living-logo.png",
-    "telephone": PHONE2_T, "slogan": "Compassion • Comfort • Dignity",
-    "address": {"@type": "PostalAddress", "streetAddress": "RBK VILLA, No. 23-A, Reddipalayam Road, Jeswant Nagar Phase 1, Jaswant Nagar, Mogappair West",
+    "telephone": PHONE1_T, "slogan": "Compassion • Comfort • Dignity",
+    "address": {"@type": "PostalAddress", "streetAddress": "RBK VILLA, No. 23-A, Reddipalayam Road, Jeswant Nagar Phase 1, Mogappair West",
                 "addressLocality": "Chennai", "postalCode": "600037", "addressRegion": "Tamil Nadu", "addressCountry": "IN"},
     "sameAs": [SAL]}, ensure_ascii=False) + '</script>'
 
@@ -222,7 +226,7 @@ def cta_band():
     <div class="reveal">{feather("band-feather")}{t("home.band.h","h2")}{t("home.band.p","p")}</div>
     <div class="band-actions reveal d1">
       <a class="btn btn-light" href="contact.html#enquiry">{t("cta.enquire")}{ARROW()}</a>
-      <a class="btn btn-ghost-light" href="tel:{PHONE2_T}">{icon("phone")}{t("cta.call")}</a>
+      <a class="btn btn-ghost-light" href="tel:{PHONE1_T}">{icon("phone")}{t("cta.call")}</a>
       <a class="btn btn-ghost-light" href="https://wa.me/{WA}" rel="noopener">{icon("chat")}{t("cta.whatsapp")}</a>
     </div>
   </div>
@@ -664,7 +668,7 @@ contact = page_head('con.k', 'con.h1', 'con.lead', 'nav.contact') + f'''
           <dt>{icon("phone")}{t("con.phone")}</dt>
           <dd><a href="tel:{PHONE1_T}">{PHONE1}</a><br><a href="tel:{PHONE2_T}">{PHONE2}</a></dd>
           <dt>{icon("chat")}{t("con.wa")}</dt>
-          <dd><a href="https://wa.me/{WA}" rel="noopener">{PHONE2}</a></dd>
+          <dd><a href="https://wa.me/{WA}" rel="noopener">{WA_DISP}</a></dd>
           <dt>{icon("pin")}{t("con.addr")}</dt>
           <dd>{t("addr.first","strong")}<br>{t("addr.full", extra=' style="white-space:pre-line"')}<br><a href="{LINKS['maps']}" rel="noopener">{t("con.map")} ↗</a></dd>
         </dl>

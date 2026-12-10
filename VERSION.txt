@@ -1,5 +1,6 @@
 samarahealth.in — version history
 ---------------------------------
+v2.14.5 (10 Dec 2026) Header: larger Samara logo (175 px; 140 px on phones) with "HEALTH CARE LLP" stretched to exactly the logo's width (Tamil: text size grows instead of letter spacing). Footer: address (line by line) + Get directions under 'Our first centre'; 'Reach us' now has Call 99767 35577, Call 73391 21616 and WhatsApp 73959 61616 buttons; footer line shortened to 'Centre for Nursing Excellence — hospital-standard care for all ages, in a homely atmosphere.' Phones: 73959 61616 (ERP WhatsApp number) no longer used for calls — top bar, floating call button and Call buttons now dial 99767 35577 / 73391 21616; WhatsApp number shown in the top bar. Address: duplicate 'Jaswant Nagar' removed. Tamil top menu fits on one line.
 v2.14.3 (10 Dec 2026) Positioning: Samara as a "Centre for Nursing Excellence" for all age groups (not only elders) — home title, kicker and lead, About lead and vision, footer, home meta description and Samara AI answer updated (English + Tamil). Elder care kept as one of the services.
 v2.14.2 (10 Dec 2026) Google Analytics added to every page (Google tag G-DZKWFYWBVN, Samara Health Care property, stream 'Samara Health Care LLP Website'). No visible change to the pages.
 v2.14.1 (04 Dec 2026) Reviews page: heading in bold pink, the line under it in larger text.
