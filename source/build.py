@@ -4,7 +4,7 @@ import json, os, html
 from content import T
 
 OUT = __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..')
-VERSION = '2.14.10'
+VERSION = '2.14.11'
 SITE = 'https://samarahealth.in'
 PHONE1, PHONE1_T = '+91 99767 35577', '+919976735577'
 PHONE2, PHONE2_T = '+91 73391 21616', '+917339121616'
@@ -157,6 +157,7 @@ def page(fname, title_key, desc, body, active=None, og_image='assets/photos/cent
     doc = f'''<!doctype html>
 <html lang="en">
 <head>
+<script src="js/samara-internal.js?v=2.14.11"></script>
 <!-- Google tag (gtag.js) - Google Analytics G-DZKWFYWBVN -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DZKWFYWBVN"></script>
 <script>
@@ -165,6 +166,7 @@ def page(fname, title_key, desc, body, active=None, og_image='assets/photos/cent
   gtag('js', new Date());
   gtag('config', 'G-DZKWFYWBVN');
 </script>
+<script src="js/samara-taps.js?v=2.14.11"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{html.escape(en_title)}</title>

@@ -1,9 +1,6 @@
-samarahealth.in v2.14.2 — Google Analytics — upload ONLY to GitHub repo: samarahealth-site (samarahealth.in)
+samarahealth.in v2.14.11 — upload ONLY to GitHub repo: samarahealth-site
 
-What changed (10-12-2026):
- - Google Analytics tag (G-DZKWFYWBVN) added right after <head> on every page.
- - source/build.py updated so future builds keep the tag; ?v=2.14.2.
- - No visible change to the pages.
-
-Upload these files at the same paths: 404.html about.html careers.html contact.html index.html
-privacy.html reviews.html services.html VERSION.txt source/build.py
+What changed (11-12-2026):
+ - Samara staff and Guest families are no longer counted in Google Analytics (js/samara-internal.js, before the Google tag).
+ - Call and WhatsApp taps counted as Analytics events samara_call_click / samara_whatsapp_click (js/samara-taps.js).
+ - All 8 pages + source/build.py + VERSION.txt.
